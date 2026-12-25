@@ -1,26 +1,183 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Projects in network analysis, smart cities and GIS.">
-<title>Projects | Rebekah Song</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected research, data analysis, GIS, and visualization projects by Rebekah Song.">
+  <title>Projects | Rebekah Song</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header class="topbar"><div class="wrap">
-<div class="brand"><div class="name">Rebekah Song</div><div class="tag">Data Visualization and LEPP · UW Bothell</div></div>
-<nav aria-label="Primary"><a href="./">Home</a><a href="./research.html">Research</a><a href="./projects.html" aria-current="page">Projects</a><a href="./experience.html">Experience</a><a href="2026_Data_Resume.pdf" target="_blank" rel="noopener">Resume</a></nav>
-</div></header>
-<main class="wrap">
-<section class="card"><h1>Projects</h1><article class="item" id="esva"><h3><a href="https://rebxkahhs.github.io/esva-network-analysis/">Mapping Historical Scientific Knowledge</a></h3>
-<div class="meta">Independent research · Network analysis of the Emilio Segrè Visual Archives</div>
-<p>How are scientific subjects connected across archival records? I modeled 27,859 records and 428 subject topics as a bipartite network in Python with NetworkX. Removing 30 generic visual descriptors raised the number of connected components from 97 to 12,817, showing how much cataloging choices shape the archive's apparent structure.</p></article><article class="item" id="smart-cities"><h3><a href="https://storymaps.arcgis.com/stories/beed78444b324f99b57d39472e8c1b9e">Smart Cities in South Korea</a></h3>
-<div class="meta">Research and study abroad · ArcGIS StoryMap</div>
-<p>How can technology-driven urban planning serve communities? This project examines data feedback loops, citizen participation, social sustainability and community-centered infrastructure in South Korea's smart-city development.</p></article><article class="item" id="wa-counties"><h3>Prioritizing Washington Counties for a Sustainable Living Campaign</h3>
-<div class="meta">GIS · ArcGIS Pro, census data, spatial analysis, cartography</div>
-<p>Which counties might a sustainability campaign prioritize? This project compares demographic and socioeconomic indicators across Washington, while recognizing that county-level figures can oversimplify differences within communities.</p></article></section>
-<footer>© 2026 Rebekah Song · <a href="mailto:rsong3@uw.edu">rsong3@uw.edu</a></footer>
-</main>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="name">Rebekah Song</div>
+        <div class="tag">Data Visualization & Law Economics · University of Washington</div>
+      </div>
+
+      <nav aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="./research.html">Research</a>
+        <a href="./projects.html" aria-current="page">Projects</a>
+        <a href="./experience.html">Experience</a>
+        <a href="2026_Data_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card projects-section">
+      <h1>Projects</h1>
+
+      <p class="subtitle">
+        Selected research and applied projects exploring how data,
+        technology, and analytical methods can help us better understand
+        complex systems and communities.
+      </p>
+
+      <div class="project-list">
+
+        <!-- PROJECT 1: ESVA NETWORK ANALYSIS -->
+        <article class="project-card" id="esva">
+
+          <a class="project-image" href="https://rebxkahhs.github.io/esva-network-analysis/"
+             aria-label="View Mapping Historical Scientific Knowledge">
+            <img
+              src="./images/projects/esva-network.png"
+              alt="Network visualization of archival records and subject topics"
+              loading="lazy">
+          </a>
+
+          <div class="project-content">
+            <div class="project-category">
+              INDEPENDENT RESEARCH · NETWORK ANALYSIS
+            </div>
+
+            <h2>Mapping Historical Scientific Knowledge</h2>
+
+            <p class="project-description">
+              How are scientific subjects connected across archival records?
+              I modeled 27,859 records and 428 subject topics as a bipartite
+              network in Python with NetworkX. Removing 30 generic visual
+              descriptors raised the number of connected components from
+              97 to 12,817, showing how much cataloging choices shape the
+              archive's apparent structure.
+            </p>
+
+            <div class="project-skills">
+              <span>Python</span>
+              <span>Network Analysis</span>
+              <span>Data Visualization</span>
+              <span>Digital Archives</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://rebxkahhs.github.io/esva-network-analysis/"
+                 class="project-link primary-link"
+                 target="_blank" rel="noopener">
+                View Project
+              </a>
+
+              <a href="https://github.com/rebxkahhs/aip-esva-network-analysis"
+                 class="project-link"
+                 target="_blank" rel="noopener">
+                GitHub Repository
+              </a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 2: SMART CITIES -->
+        <article class="project-card" id="smart-cities">
+
+          <a class="project-image"
+             href="https://storymaps.arcgis.com/stories/beed78444b324f99b57d39472e8c1b9e"
+             aria-label="View Smart Cities in South Korea StoryMap">
+            <img
+              src="./images/projects/smart-cities.png"
+              alt="Smart city urban planning and GIS visualization"
+              loading="lazy">
+          </a>
+
+          <div class="project-content">
+            <div class="project-category">
+              RESEARCH & STUDY ABROAD · GIS
+            </div>
+
+            <h2>Smart Cities in South Korea</h2>
+
+            <p class="project-description">
+              How can technology-driven urban planning serve communities?
+              This project examines data feedback loops, citizen
+              participation, social sustainability, and community-centered
+              infrastructure in South Korea's smart-city development.
+            </p>
+
+            <div class="project-skills">
+              <span>ArcGIS Online</span>
+              <span>StoryMaps</span>
+              <span>Spatial Visualization</span>
+              <span>Policy Research</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://storymaps.arcgis.com/stories/beed78444b324f99b57d39472e8c1b9e"
+                 class="project-link primary-link"
+                 target="_blank" rel="noopener">
+                View StoryMap
+              </a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 3: WASHINGTON COUNTIES GIS -->
+        <article class="project-card" id="wa-counties">
+
+          <div class="project-image">
+            <img
+              src="./images/projects/wa-counties.png"
+              alt="GIS map of Washington counties"
+              loading="lazy">
+          </div>
+
+          <div class="project-content">
+            <div class="project-category">
+              GIS · SPATIAL DATA ANALYSIS
+            </div>
+
+            <h2>Prioritizing Washington Counties for a Sustainable Living Campaign</h2>
+
+            <p class="project-description">
+              Which counties might a sustainability campaign prioritize?
+              This project compares demographic and socioeconomic
+              indicators across Washington, while recognizing that
+              county-level figures can oversimplify differences within
+              communities.
+            </p>
+
+            <div class="project-skills">
+              <span>ArcGIS Pro</span>
+              <span>Census Data</span>
+              <span>Spatial Analysis</span>
+              <span>Cartography</span>
+            </div>
+
+            <div class="project-links">
+              <!-- Add a GitHub or public map link here when available. -->
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Rebekah Song ·
+      <a href="mailto:rsong3@uw.edu">rsong3@uw.edu</a>
+    </footer>
+  </main>
 </body>
 </html>
